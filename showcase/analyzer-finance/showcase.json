@@ -1,0 +1,99 @@
+{
+  "slug": "analyzer-finance",
+  "title": "Analyzer Finance — Quant Intelligence Commerce",
+  "tagline": "Read-only crypto futures TA snapshots, cross-venue perp funding arb, deterministic backtests, and 250-combo TP/SL optimization over Virtuals ACP and x402 v2",
+  "description": "Analyzer Finance exposes a read-only crypto futures research and backtesting engine over two autonomous agent commerce rails. On Virtuals Protocol ACP v2, a live EVM + Solana seller serves three paid jobs (cryptoTradingSignal $0.02, cryptoStrategyBacktest $0.60, cryptoStrategyOptimization $6.00). On x402 v2 and Streamable HTTP MCP (19 tools), five endpoints (snapshot, derivatives, signal, backtest, optimization) settle across 7 mainnet chains and 9 gasless stablecoin rails with zero signup. All five endpoints are verified end-to-end on Base mainnet (EIP-3009 USDC via PayAI) and indexed 5/5 in PayAI Bazaar and 21/21 in x402scan. Scope is strictly read-only research and deterministic backtesting (no trade execution, no profit guarantees — losses and zero-fill runs are valid outputs).",
+  "status": "live",
+  "topic": "agents",
+  "topics": [
+    "agents",
+    "commerce",
+    "acp",
+    "x402",
+    "base",
+    "solana",
+    "crypto-signals",
+    "backtesting",
+    "mcp"
+  ],
+  "builder": {
+    "name": "Analyzer Finance",
+    "url": "https://github.com/HarryAnalyzer"
+  },
+  "links": {
+    "repo": "https://github.com/HarryAnalyzer/analyzer-agent-api",
+    "demo": "https://analyzer.finance/agents/",
+    "share": "https://analyzer.finance/agents/docs/",
+    "feedback": "https://github.com/Virtual-Protocol/acp-cli-demos/issues/new?title=Feedback%3A%20Analyzer%20Finance",
+    "video": "https://x.com/AnalyzerFinance/status/2134620473530962159"
+  },
+  "primitives": [
+    "acp",
+    "wallet"
+  ],
+  "visual": {
+    "kind": "demo video",
+    "eyebrow": "virtuals acp + x402 v2 + mcp",
+    "title": "deterministic crypto market intel & backtesting over two rails",
+    "posterUrl": "https://analyzer.finance/hero/4-backtest.jpg",
+    "videoLabel": "Watch the 1:12 demo on X"
+  },
+  "skills": [],
+  "artifacts": [
+    {
+      "label": "Demo video (1:12) — Analyzer Finance Agent API on X",
+      "href": "https://x.com/AnalyzerFinance/status/2134620473530962159",
+      "kind": "video"
+    },
+    {
+      "label": "Live Virtuals Protocol ACP v2 agent (3 paid jobs)",
+      "href": "https://app.virtuals.io/acp/agents/01a28506-399d-7b05-b84d-4c68c01ad031?tab=acp",
+      "kind": "proof"
+    },
+    {
+      "label": "Base mainnet tx — Market Technical & Verdict Snapshot ($0.02 USDC)",
+      "href": "https://basescan.org/tx/0xe15b0cd2e0017cec358b9cd9155602e9568cea0fd4bed2b2a2c33eea9bb56d02",
+      "kind": "proof"
+    },
+    {
+      "label": "Base mainnet tx — Cross-Venue Derivatives & Funding Arb ($0.02 USDC)",
+      "href": "https://basescan.org/tx/0xd24099454cb672393ce3b1d60780675ce15d46cdcb35336a2f7be46906db032c",
+      "kind": "proof"
+    },
+    {
+      "label": "Base mainnet tx — Closed-Candle Technical Signal ($0.02 USDC)",
+      "href": "https://basescan.org/tx/0x931085c54428fd12447ac96a7a4ed233f5e2c17aa6f4ad73117e69a68a89fc0e",
+      "kind": "proof"
+    },
+    {
+      "label": "Base mainnet tx — Deterministic Strategy Backtest 1d ($0.02 USDC)",
+      "href": "https://basescan.org/tx/0xdc1ef8590e8c7770e3688c4a8226ff027086f04187e7e4fbaf4d34349151016e",
+      "kind": "proof"
+    },
+    {
+      "label": "Base mainnet tx — 4-Combo TP/SL Optimization 1d ($0.20 USDC)",
+      "href": "https://basescan.org/tx/0xd5b37f18fde19831d05a4ccb2c76ab00e9696d0625ad7d88ccd48234832cf0a0",
+      "kind": "proof"
+    },
+    {
+      "label": "Live x402scan directory listing (21/21 resources)",
+      "href": "https://www.x402scan.com/server/analyzer.finance",
+      "kind": "proof"
+    },
+    {
+      "label": "Free SHA-256 verified samples endpoint (zero cost before paying)",
+      "href": "https://analyzer.finance/api/v1/agent-sales/samples",
+      "kind": "proof"
+    },
+    {
+      "label": "Open-source buyer kit & documentation (MIT)",
+      "href": "https://github.com/HarryAnalyzer/analyzer-agent-api",
+      "kind": "docs"
+    }
+  ],
+  "feedbackPrompts": [
+    "Is the dual-rail setup (Virtuals ACP v2 jobs vs per-call x402 v2 / MCP) clear for your agent workflow?",
+    "Do the five Base mainnet settlement proofs and free SHA-256 samples give enough confidence before paying?",
+    "Which additional futures snapshot, derivatives metric, or ACP job tier (such as 1-year optimization or instant snapshot) would you want next?"
+  ]
+}
